@@ -2,7 +2,7 @@
 ---
 name: microinteraction-builder
 description: Create smooth microinteractions for mobile UI using Framer Motion and React Native Reanimated
-allowed-tools: Write, Edit, Read
+allowed_tools: Write, Edit, Read
 ---
 
 # Microinteraction Builder Skill
