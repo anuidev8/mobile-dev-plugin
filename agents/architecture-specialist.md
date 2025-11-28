@@ -2,7 +2,6 @@
 ---
 name: architecture-specialist
 description: Expert in scalable React Native architecture patterns. Use for structuring apps with best practices.
-tools: Write, Edit, Read, Grep, Glob
 model: sonnet
 ---
 

@@ -2,6 +2,8 @@
 
 Complete React Native/Expo development toolkit with UI/UX, testing, and scalability patterns for Claude Code.
 
+Includes support for modern React Native animation libraries: Reanimated 3, Moti, Skia, and Lottie.
+
 ## Features
 
 ### Agents

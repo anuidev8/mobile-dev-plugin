@@ -2,7 +2,6 @@
 ---
 name: mobile-tester
 description: Testing specialist for React Native. Use proactively after code changes.
-tools: Bash, Read, Write
 model: sonnet
 ---
 
