@@ -1,0 +1,6 @@
+{
+    "name": "mobile-dev-toolkit",
+    "version": "1.0.0",
+    "description": "Complete React Native/Expo development toolkit with UI/UX, testing, and scalability patterns",
+    "author": {"name": "Angel Mateus"}
+  }

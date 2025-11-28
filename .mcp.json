@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "timeout": 30000
+    },
+    "figma-design": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@figma/mcp-server"],
+      "env": {
+        "FIGMA_API_TOKEN": "${FIGMA_API_TOKEN}"
+      },
+      "timeout": 60000
+    },
+    "context7": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"],
+      "env": {
+        "CONTEXT7_API_KEY": "ctx7sk-146fdc3e-5362-4dd9-a9c4-f464fbc12f99"
+      },
+      "timeout": 60000
+    }
+  },
+  "marketplaces": [
+    {
+      "source": "anuidev8/mobile-dev-marketplace"
+    }
+  ]
+}
