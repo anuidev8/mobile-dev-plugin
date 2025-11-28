@@ -6,10 +6,12 @@ Includes support for modern React Native animation libraries: Reanimated 3, Moti
 
 ## Features
 
-### Agents
-- **UI Designer** - Expert in mobile UI/UX design patterns and best practices
-- **Architecture Specialist** - Mobile app architecture, state management, and scalability
-- **Tester** - Comprehensive testing strategies for mobile applications
+### Agents (5 Specialized Experts)
+- **UI Designer** - Mobile UI/UX design, animations (Reanimated, Moti, Skia), accessibility (WCAG 2.2 AA), and design systems
+- **Architecture Specialist** - Scalable app architecture, state management (Zustand, Redux, React Query), Clean Architecture patterns
+- **Mobile Tester** - Comprehensive testing (Jest, Detox, accessibility, performance, E2E)
+- **Performance Optimizer** - 60fps optimization, memory leak detection, bundle size reduction, FPS profiling
+- **Native Integration Specialist** - Native modules, platform-specific code, SDK integration (iOS/Android)
 
 ### Skills
 - **Microinteraction Builder** - Create smooth, engaging mobile microinteractions
@@ -48,9 +50,11 @@ Then install via Claude Code plugin manager.
 ### Using Agents
 
 Invoke agents using the Task tool or through Claude Code's agent interface:
-- `/agent ui-designer` - For UI/UX design help
-- `/agent architecture-specialist` - For architecture decisions
-- `/agent tester` - For testing strategies
+- `/agent ui-designer` - For UI/UX design, animations, and accessibility
+- `/agent architecture-specialist` - For architecture decisions and state management
+- `/agent mobile-tester` - For comprehensive testing strategies
+- `/agent performance-optimizer` - For FPS optimization and memory leak fixes
+- `/agent native-integration-specialist` - For native module integration and platform-specific code
 
 ### Using Skills
 
@@ -71,14 +75,17 @@ mobile-dev-plugin/
 ├── agents/
 │   ├── ui-designer.md
 │   ├── architecture-specialist.md
-│   └── tester.md
+│   ├── tester.md
+│   ├── performance-optimizer.md
+│   └── native-integration-specialist.md
 ├── skills/
 │   └── microinteraction-builder/
 │       └── SKILL.md
 ├── commands/
 │   └── create-screen.md
-└── hooks/
-    └── hook.json
+├── hooks/
+│   └── hooks.json
+└── .mcp.json
 ```
 
 ## Author
